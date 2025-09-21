@@ -1,0 +1,13 @@
+# Always normalize text files to LF in the repo, convert to CRLF on checkout (Windows-friendly)
+* text=auto
+
+# Force shell scripts and config files to always use LF
+*.sh text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.jsx text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

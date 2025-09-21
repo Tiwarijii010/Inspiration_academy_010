@@ -1,0 +1,71 @@
+/* Theme Variables */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --button-bg: #007bff;
+  --button-text: #ffffff;
+  --button-hover: #0056b3;
+  --card-bg: #f9f9f9;
+  --transition-speed: 0.3s;
+}
+
+[data-theme='dark'] {
+  --bg-color: #001f3f;
+  --text-color: #f5f5f5;
+  --button-bg: #3399ff;
+  --button-text: #ffffff;
+  --button-hover: #1a73e8;
+  --card-bg: #1f1f1f;
+}
+
+.admin-panel-container {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.admin-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.admin-actions button,
+.back-btn {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color var(--transition-speed);
+}
+
+.admin-actions button:hover,
+.back-btn:hover {
+  background-color: var(--button-hover);
+}
+
+.back-btn {
+  position: absolute;
+  left: 2rem;
+  top: 10rem;
+}
+
+@media (max-width: 600px) {
+  .admin-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .back-btn {
+    position: static;
+    margin-bottom: 20px;
+  }
+}

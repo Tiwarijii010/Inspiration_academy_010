@@ -1,0 +1,145 @@
+/* Theme Variables */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --header-bg: #f8f8f8;
+  --header-text: #111111;
+  --link-hover: #007bff;
+  --button-bg: transparent;
+  --button-hover: #e0e0e0;
+  --transition-speed: 0.3s;
+}
+
+[data-theme='dark'] {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --header-bg: #001f3f;
+  --header-text: #ffffff;
+  --link-hover: #66aaff;
+  --button-bg: transparent;
+  --button-hover: #333333;
+}
+
+/* Header Container */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+/* Logo */
+
+
+.logo a {
+  color: var(--header-text);
+  font-size: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color var(--transition-speed);
+}
+
+.logo img {
+  width: 5.5rem; /* Adjust size as needed */
+  height: 5.5rem;
+  border-radius: 50%;
+  object-fit: cover; /* Keeps image aspect ratio and fills the circle */
+  vertical-align: middle;
+}
+
+.logo a:hover {
+  color: var(--link-hover);
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: var(--header-text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color var(--transition-speed);
+}
+
+.nav-links a:hover {
+  color: var(--link-hover);
+}
+
+/* User Info */
+.user-info {
+  margin-right: 10px;
+  font-size: 0.9rem;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: var(--button-bg);
+  border: none;
+  color: var(--header-text);
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.logout-btn:hover {
+  background-color: var(--button-hover);
+  color: var(--link-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo a {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    font-size: 0.9rem;
+  }
+
+  .logout-btn {
+    font-size: 0.85rem;
+    padding: 4px 10px;
+  }
+}
+
+
+/* Theme Toggle Button */
+.theme-toggle {
+  background: var(--button-bg);
+  border: 1px solid var(--button-hover);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--header-text);
+  transition: background-color var(--transition-speed), color var(--transition-speed), border var(--transition-speed);
+}
+
+.theme-toggle:hover {
+  background-color: var(--button-hover);
+  color: var(--link-hover);
+  border-color: var(--link-hover);
+}

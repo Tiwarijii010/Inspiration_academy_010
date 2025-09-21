@@ -1,0 +1,183 @@
+:root {
+  --primary: #007bff;
+  --hover: #0056b3;
+  --danger: #dc3545;
+  --success: #28a745;
+  --light-border: #cccccc;
+  --light-bg: #f9f9f9;
+  --font-color: #333;
+}
+
+[data-theme="dark"] {
+  --primary: #3399ff;
+  --hover: #1a73e8;
+  --danger: #f87171;
+  --success: #34d399;
+  --light-border: #444;
+  --light-bg: #001f4f;
+  --font-color: #eee;
+}
+/* CreateQuestion.css */
+/* ================================
+   CreateQuestion.css
+   ================================ */
+
+.create-question-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--light-bg);
+  border: 1px solid var(--light-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  color: var(--font-color);
+  transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+.create-question-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.create-question-container .gpt-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-field label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--font-color);
+}
+
+.form-field select,
+.form-field input[type="file"] {
+  padding: 0.5rem;
+  border: 1px solid var(--light-border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--font-color);
+  transition: border 0.2s, background 0.2s;
+}
+
+[data-theme="dark"] .form-field select,
+[data-theme="dark"] .form-field input[type="file"] {
+  background: #111827;
+  border: 1px solid var(--light-border);
+  color: var(--font-color);
+}
+
+.step-field {
+  padding: 1rem;
+  border: 1px dashed var(--light-border);
+  border-radius: 10px;
+  background: rgba(0, 123, 255, 0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.remove-step-btn {
+  align-self: flex-start;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: var(--danger);
+  color: white;
+  transition: background 0.2s;
+}
+
+.remove-step-btn:hover {
+  background: #b02a37;
+}
+
+button[type="button"],
+button[type="submit"] {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  align-self: flex-start;
+}
+
+button[type="button"]:hover,
+button[type="submit"]:hover {
+  background: var(--hover);
+}
+
+.message {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  background: var(--light-bg);
+  border: 1px solid var(--light-border);
+}
+
+.message:before {
+  content: "💡 ";
+}
+
+.message:contains("✅") {
+  color: var(--success);
+}
+
+.message:contains("❌") {
+  color: var(--danger);
+}
+
+/* Quill styling adjustments */
+.ql-container {
+  border-radius: 6px;
+  border: 1px solid var(--light-border);
+  background: #fff;
+}
+
+[data-theme="dark"] .ql-container {
+  background: #111827;
+  border: 1px solid var(--light-border);
+}
+
+.ql-toolbar {
+  border-radius: 6px 6px 0 0;
+  border: 1px solid var(--light-border);
+  background: var(--light-bg);
+}
+
+.ql-editor {
+  min-height: 120px;
+  font-size: 1rem;
+  color: var(--font-color);
+}

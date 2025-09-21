@@ -1,0 +1,5 @@
+*node_modules
+*seedadmin.js
+*.env
+*test.js
+*seedadmindeletestudent.js
